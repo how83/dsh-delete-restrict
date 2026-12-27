@@ -1,7 +1,7 @@
 {
   "name": "dsh-delete-restrict",
-  "version": "0.1.0",
-  "description": "「删除限制」权限预设的执行侧：除删除以外的操作不再询问，删除前请求确认。",
+  "version": "0.2.0",
+  "description": "「删除限制」权限预设的执行侧：除删除以外的操作不再询问，删除前先由模型说明后果，再请用户确认。",
   "type": "module",
   "main": "./src/index.mjs",
   "exports": {
